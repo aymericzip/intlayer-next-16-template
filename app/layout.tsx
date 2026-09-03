@@ -1,12 +1,11 @@
+import type { FC, PropsWithChildren } from "react";
 import "./globals.css";
-import { IntlayerClientProvider, type NextLayoutIntlayer } from "next-intlayer";
 
-const RootLayout: NextLayoutIntlayer = async ({ children, params }) => {
-  const { locale } = await params;
-
-  return (
-    <IntlayerClientProvider locale={locale}>{children}</IntlayerClientProvider>
-  );
-};
+const RootLayout: FC<PropsWithChildren> = ({ children }) => (
+  <>
+    {/* Can add other global providers here, such as tanstack query or more */}
+    {children}
+  </>
+);
 
 export default RootLayout;

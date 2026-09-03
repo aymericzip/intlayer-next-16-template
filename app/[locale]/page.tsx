@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { type NextPageIntlayer } from "next-intlayer";
-import { IntlayerServerProvider, useIntlayer } from "next-intlayer/server";
+import { useIntlayer } from "next-intlayer/server";
 import type { FC } from "react";
 import { ClientComponentExample } from "../../components/ClientComponentExample";
 import { LocaleSwitcher } from "../../components/LocaleSwitcher/LocaleSwitcher";
@@ -77,10 +77,7 @@ const PageContent: FC = () => {
   );
 };
 
-// @ts-ignore Fix NextPageIntlayer type
-const Page: NextPageIntlayer = async ({ params }) => {
-  const { locale } = await params;
-
+const Page: NextPageIntlayer = async () => {
   return (
     <>
       <PageContent />

@@ -9,6 +9,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 const LocaleLayout: NextLayoutIntlayer = async ({ children, params }) => {
   const { locale } = await params;
+  
   return (
     <IntlayerProvider locale={locale}>
       <html lang={locale} dir={getHTMLTextDir(locale)}>
