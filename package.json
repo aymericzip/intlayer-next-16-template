@@ -15,22 +15,22 @@
   "dependencies": {
     "fuse.js": "7.5.0",
     "intlayer": "latest",
-    "next": "^16.3.2",
+    "next": "^16.3.4",
     "next-intlayer": "latest",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
   "devDependencies": {
     "@intlayer/swc": "latest",
-    "@tailwindcss/postcss": "^4.3.2",
-    "@types/node": "^26.1.0",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^26.4.1",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
     "eslint": "^10.6.0",
-    "eslint-config-next": "16.3.2",
+    "eslint-config-next": "16.3.4",
     "eslint-plugin-intlayer": "latest",
     "intlayer-editor": "latest",
-    "tailwindcss": "^4.3.2",
-    "typescript": "^6.0.3"
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
   }
 }
