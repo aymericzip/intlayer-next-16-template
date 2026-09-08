@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "intlayer watch --with 'next dev'",
+    "dev": "next dev",
     "dev:webpack": "next dev --webpack",
     "start:editor": "intlayer-editor start --with 'next dev'",
     "editor": "intlayer-editor start",
